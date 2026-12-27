@@ -1,0 +1,1 @@
+{"key":"run","value":{"at":"2026-12-27T00:13:55.488Z","durationMs":4878,"ok":true,"steps":{"tokensApi":568,"discoverPools":658,"readPools":1575,"history":18,"actionsScan+save":2056,"actionDetails":1},"consecutiveFailures":0}}
